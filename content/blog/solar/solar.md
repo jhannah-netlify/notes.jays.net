@@ -1,7 +1,7 @@
 ---
 title: Solar panels
 description: On my house
-date: 2026-10-14
+date: 2026-12-17
 image: net-metering.png
 tags:
 ---

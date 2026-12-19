@@ -1,7 +1,7 @@
 ---
 title: '"AI" for computer programming'
 description: What I'm using when.
-date: 2026-05-07
+date: 2026-12-19
 # image: asia.jpg
 # tags:
 ---
@@ -10,6 +10,50 @@ Experience: 30 years of computer programming. In 2023 my career
 veered off of large scale back-end development (DBs, APIs, etc.) and into
 "DevOps" (gluing dataflow tools together w/o building large bespoke ones
 in house). My title is "Data Engineer" but I wouldn't say I'm doing much of that.
+
+## 2026-12-19
+
+For 30 years I've been solving computer data problems for money.
+
+The interfaces I used to do that for 29 years, and the interfaces I use now are fundamentally different.
+
+In December my company paid $58.06 total for Claude Sonnet 5.5 (medium) for my usage. For 29 years if my
+boss had demanded my December productivity that *might* have been possible if I had... 20(?) engineers
+reporting to me. Human payroll: $300,000 that month?
+
+Now I tell Claude to do things I would have spent a week doing myself. Claude spend: $2. In 5 minutes.
+
+No group of humans can do what Claude can do that fast. At any price.
+
+I am NOT saying "AI" is a good thing for humanity overall. Environmental and wealth disparity 
+concerns are valid and potentially disastrous.
+
+I am NOT saying the current cost model is sustainable. Presumably we're in for a
+[19th century style collapse](https://en.wikipedia.org/wiki/Panic_of_1893#Railroads)
+when investors massively overbuilt the latest revolutionary tech: railroads. See also in 1999 when
+[I worked for a European fibre-optic telecom](http://jays.net/resume/resume.html) and most
+of those companies (including "mine") went bankrupt. The rails and
+[fibre were useful](https://en.wikipedia.org/wiki/Dark_fibre), but the owners got wiped out.
+New people came in and bought those assets for pennies on the dollar.
+
+I am NOT saying humans are no longer needed to solve computer problems. "Vibe coding" is real
+and tempting and can lead to disastrous mountains of expensive garbage.
+
+I am saying that the job I did for 29 years no longer exists for humans. The tools have changed.
+
+So what's my job now? Now I am flooded with requests from all over the organization to integrate
+data sources into other data sources. I'm a CTO, without that title or salary, and all my
+employees are Claude agents.
+
+Each request is a Claude session that acts like a Project Manager. That session launches other
+sessions that act like Senior Engineers. They work the problem, communicating with the requestors
+(with my corrections and guidance), and implement solutions (with my review and corrections).
+
+But instead of checking in with my 10 Project Managers once every 2 weeks (this Sprint),
+the elapsed time is minutes. I am the bottleneck. A necessary one. In my opinion. So far.
+
+Fascinating.
+
 
 ## 2026-05-07
 

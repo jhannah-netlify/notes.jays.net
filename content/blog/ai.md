@@ -34,7 +34,8 @@ when investors massively overbuilt the latest revolutionary tech: railroads. See
 [I worked for a European fibre-optic telecom](http://jays.net/resume/resume.html) and most
 of those companies (including "mine") went bankrupt. The rails and
 [fibre were useful](https://en.wikipedia.org/wiki/Dark_fibre), but the owners got wiped out.
-New people came in and bought those assets for pennies on the dollar.
+New people came in and bought those assets for pennies on the dollar. At the time of this
+writing YouTube is awash with "the AI collapse has begun??" videos.
 
 I am NOT saying humans are no longer needed to solve computer problems. "Vibe coding" is real
 and tempting and can lead to disastrous mountains of expensive garbage.

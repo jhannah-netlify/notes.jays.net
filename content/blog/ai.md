@@ -39,14 +39,18 @@ New people came in and bought those assets for pennies on the dollar.
 I am NOT saying humans are no longer needed to solve computer problems. "Vibe coding" is real
 and tempting and can lead to disastrous mountains of expensive garbage.
 
+I am NOT saying I am unconcerned about the future of the industry. Old pre-"AI" honed neck beards
+like me will die off. Young people interested in solving computer problems for money will learn
+the craft differently than I did decades ago.
+
 I am saying that the job I did for 29 years no longer exists for humans. The tools have changed.
 
 So what's my job now? Now I am flooded with requests from all over the organization to integrate
 data sources into other data sources. I'm a CTO, without that title or salary, and all my
 employees are Claude agents.
 
-Each request is a Claude session that acts like a Project Manager. That session launches other
-sessions that act like Senior Engineers. They work the problem, communicating with the requestors
+Each request is a Claude session that acts like my Project Manager. That session launches other
+sessions that act like their Senior Engineers. They work the problem, communicating with the requestors
 (with my corrections and guidance), and implement solutions (with my review and corrections).
 
 But instead of checking in with my 10 Project Managers once every 2 weeks (this Sprint),

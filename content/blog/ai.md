@@ -59,6 +59,7 @@ the elapsed time is minutes. I am the bottleneck. A necessary one. In my opinion
 
 Fascinating.
 
+<iframe src="https://klipy.com/gifs/useless-box-robot/player" width="640" height="358" title="Useless Box Robot in Action" frameborder="0" allowfullscreen loading="lazy"></iframe>
 
 ## 2026-05-07
 
